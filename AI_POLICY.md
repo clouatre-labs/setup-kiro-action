@@ -1,39 +1,20 @@
 # AI Policy
 
-AI coding tools are used in this project as productivity aids, the same
-way we use any other development tool. Every decision, review, and
-authorship credit belongs to a human, except automated dependency updates.
+AI coding tools are used in this project, but correctness is established by verification, not by trust in a draft, human or machine. Every submitted change has exactly one accountable author: a human. Automated dependency bots are the only exception.
 
 ## For contributors
 
-- You may use AI tools to draft, refactor, or explore ideas.
-- You are the author of everything you submit. You must be able to
-  explain and defend every change.
-- Keep PRs small and atomic. Each PR must leave the codebase in a
-  working state and be scoped to a single logical change.
-- Write code that is readable and maintainable. Prefer simple, direct
-  solutions. If a change cannot be explained clearly, simplify it.
-- Do not list an AI system as a co-author. Copyright for all
-  contributions rests with the human contributor.
-- Do not post AI-generated text to issues, discussions, or review
-  comments without reading and editing it first.
+- You may use AI tools to draft, refactor, explore, or validate changes. You remain the author: you must be able to explain and defend every change, and you must run the test suite and validation harness yourself before requesting review. "The tool said it works" is not a test.
+- Every PR must implement one validated issue. Out-of-scope changes are rejected on scope, regardless of quality.
+- If AI meaningfully drafted a change, add an `Assisted-by: <tool>` trailer to the commit message and disclose the tool's role in the PR description. Never use `Co-authored-by:` for an AI system. Copyright and responsibility for the change rest with the person whose GPG-signed `Signed-off-by` certifies the DCO.
+- Write code that is readable and maintainable. Prefer simple, direct solutions. If a change cannot be explained clearly, simplify it.
+- AI-generated text in issues, discussions, or review replies must be verified and edited by a human before posting; you own its content.
+- Regenerating a submission without engaging review feedback is a violation, not a response. Repeated iterations of this kind count against the contribution.
 
-## For maintainers
+## For reviewers
 
-- All non-trivial changes require approval from a named human reviewer
-  before merge, regardless of how the code was drafted.
-- We read every line we approve. If a PR is too large to review carefully,
-  we will ask for it to be split.
+- Approval rests on a validated issue with acceptance criteria, green CI (format, lint, tests, conventional commits, signed commits), and targeted human review of high-risk surfaces: security, public API, authentication, data handling, and dependencies.
+- Reviewers verify intent and risk, not every line. The contributor owns every line.
+- Close on the rule, never on suspicion. "This changes files the issue does not touch" or "the author could not explain this function" are enforceable; "this looks AI-generated" is not.
 
-We reserve the right to close PRs that do not meet these standards
-without review. Repeated violations or patterns of low-effort
-AI-generated submissions may result in restrictions on future
-contributions.
-
-## Enforced controls
-
-This policy is backed by enforced controls: GPG-signed commits,
-Developer Certificate of Origin, required code owner review, SLSA
-Level 3 build provenance, and OpenSSF Best Practices Silver. These are
-not decorative. They ensure that a named, verified human is accountable
-for every change that reaches users.
+We reserve the right to close PRs that do not meet these standards without review. Repeated violations or patterns of low-effort AI-generated submissions may result in restrictions on future contributions.
