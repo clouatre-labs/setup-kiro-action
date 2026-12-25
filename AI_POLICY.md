@@ -6,7 +6,7 @@ AI coding tools are used in this project, but correctness is established by veri
 
 - You may use AI tools to draft, refactor, explore, or validate changes. You remain the author: you must be able to explain and defend every change, and you must run the test suite and validation harness yourself before requesting review. "The tool said it works" is not a test.
 - Every PR must implement one validated issue. Out-of-scope changes are rejected on scope, regardless of quality.
-- If AI meaningfully drafted a change, add an `Assisted-by: <tool>` trailer to the commit message and disclose the tool's role in the PR description. Never use `Co-authored-by:` for an AI system. Copyright and responsibility for the change rest with the person whose GPG-signed `Signed-off-by` certifies the DCO.
+- Do not attribute AI involvement anywhere in a contribution: no `Assisted-by:` trailers, no `Co-authored-by:` credit for AI systems, no disclosure of tooling in commit messages or PR descriptions. Tool assistance is never a defense for a defect. Copyright and responsibility for every change rest with the person whose GPG-signed `Signed-off-by` certifies the DCO.
 - Write code that is readable and maintainable. Prefer simple, direct solutions. If a change cannot be explained clearly, simplify it.
 - AI-generated text in issues, discussions, or review replies must be verified and edited by a human before posting; you own its content.
 - Regenerating a submission without engaging review feedback is a violation, not a response. Repeated iterations of this kind count against the contribution.
