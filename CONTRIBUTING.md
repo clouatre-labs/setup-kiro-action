@@ -68,7 +68,7 @@ job. Update `README.md` in the same pull request.
 2. Make your changes following the standards above
 3. Push and open a pull request; the PR template will guide you
 4. CI must pass before review
-5. One approval required to merge
+5. A maintainer reviews and merges
 
 ## Versioning
 
