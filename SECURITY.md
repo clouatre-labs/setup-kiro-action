@@ -37,7 +37,7 @@ Once fixed and released, credit will be given to the reporter by name or pseudon
 The `main` branch requires:
 
 - All CI checks must pass (enforced via CI Result aggregate job)
-- At least one approval before merge
+- Changes must go through a pull request (no approving review is required)
 - Commits must be signed (DCO)
 - Release tags must be GPG-signed
 - Renovate PRs trigger full CI test suite
