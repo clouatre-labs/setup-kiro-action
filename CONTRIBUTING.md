@@ -74,3 +74,12 @@ Add a test step or job when introducing new inputs, outputs, or install behavior
 We follow [SemVer](https://semver.org/): MAJOR (breaking), MINOR (new features), PATCH (fixes).
 
 The `v1` floating tag is updated automatically on each release to track the latest v1.x.
+
+## Issue and PR templates
+
+GitHub fills in the template when you open an issue or pull request in the
+browser. From the command line, run
+`gh repo view --json issueTemplates,pullRequestTemplates` first, because
+`--body` and `--body-file` apply no template. Issue templates are inherited from
+[clouatre-labs/.github](https://github.com/clouatre-labs/.github); only the PR
+template is local.
